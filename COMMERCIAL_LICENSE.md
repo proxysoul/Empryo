@@ -1,6 +1,6 @@
 # Commercial License
 
-SoulForge is licensed under the [Business Source License 1.1](LICENSE).
+SoulForge is licensed under the [Business Source License 1.1](SOULFORGE_LICENSE.md).
 
 ## What you can do for free
 

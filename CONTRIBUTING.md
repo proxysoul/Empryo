@@ -359,4 +359,4 @@ If you're unsure whether something is in scope, open an issue first.
 
 ## License
 
-Business Source License 1.1. By contributing, you agree your code is licensed under the same terms. See [LICENSE](LICENSE) and [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md) for details.
+Business Source License 1.1. By contributing, you agree your code is licensed under the same terms. See [SOULFORGE_LICENSE.md](SOULFORGE_LICENSE.md) and [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md) for details.
