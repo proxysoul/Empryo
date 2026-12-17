@@ -86,13 +86,13 @@ One agent, the same map and memory, wherever you run it.
 
 ## Public core and engine
 
-This repository contains the public SoulForge v2 core and engine code under its [existing license](LICENSE). It is not the full source of Empryo v3; the current desktop app, new surfaces and newest features are developed privately.
+This repository contains the public SoulForge v2 core and engine code under its [existing license](LICENSE). It is not the full source of Empryo (v3, v4 and later); the current desktop app, new surfaces and newest features are developed privately.
 
-## Empryo v3 usage
+## Empryo usage
 
-Empryo v3 is free for personal and internal business use, including company development, paid client work and headless CI. You can sell the work you create with it. Selling, hosting, wrapping or bundling Empryo itself as a commercial offering requires the owner's explicit prior written permission in a separate commercial license. Contact **empryo@proxysoul.com**.
+Empryo is proprietary. Every release from v3 on, including v4 and later, uses the same Empryo License 1.0 with the same terms. It is free for personal and internal business use, including company development, paid client work and headless CI. You can sell the work you create with it. Selling, hosting, wrapping or bundling Empryo itself as a commercial offering requires the owner's explicit prior written permission in a separate commercial license. Contact **empryo@proxysoul.com**.
 
-The [Empryo v3 license](EMPRYO_V3_LICENSE.md) applies only to distributions supplied under those terms. It does not replace this repository's [SoulForge license](LICENSE), revoke earlier grants or change their existing conversion rights.
+The [Empryo license](EMPRYO_V3_LICENSE.md) applies only to distributions supplied under those terms. It does not replace this repository's [SoulForge license](LICENSE), revoke earlier grants or change their existing conversion rights.
 
 Bugs go to [Issues](https://github.com/proxysoul/soulforge/issues), ideas to [Discussions](https://github.com/proxysoul/soulforge/discussions).
 

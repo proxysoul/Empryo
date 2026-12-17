@@ -2,7 +2,7 @@ name: CI
 
 # v2 is archived. This repo now carries the issue tracker and the locale
 # catalogs; code PRs are lint + typecheck only. No compile gate, no Windows
-# bundles, no installers — releases are cut from v3 (private).
+# bundles, no installers — Empryo releases (v3 and later) are cut privately.
 
 on:
   push:

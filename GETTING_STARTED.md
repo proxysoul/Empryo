@@ -1,6 +1,6 @@
 # Getting Started
 
-This guide covers SoulForge v2. For Empryo v3, read the [quickstart](https://empryo.com/docs/quickstart): install, connect a model and prompt. The code map, language servers and your project's test, lint and typecheck commands set themselves up in the background.
+This guide covers SoulForge v2. For current Empryo (v3, v4 and later), read the [quickstart](https://empryo.com/docs/quickstart): install, connect a model and prompt. The code map, language servers and your project's test, lint and typecheck commands set themselves up in the background.
 
 For a quick overview of what SoulForge does, see the [README](README.md).
 
