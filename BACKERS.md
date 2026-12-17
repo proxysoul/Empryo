@@ -68,6 +68,12 @@ _None yet._
 - **Levi** ([@feketefh](https://github.com/feketefh))
 - **Praneeth Merugu** ([@PraneethMerugu](https://github.com/PraneethMerugu))
 
+### Monthly sponsors
+
+> Listed without a tier.
+
+- **Dilergore** ([@Dilergore](https://github.com/Dilergore))
+
 ---
 
 ## Permanent backers
