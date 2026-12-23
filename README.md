@@ -96,7 +96,7 @@ The agent works on your computer and your phone shows every step. Steer it, answ
 
 Same agent, same map, same memory. Run it in the [terminal](https://empryo.com/docs/surfaces/tui), [without a screen](https://empryo.com/docs/surfaces/headless) in scripts and CI, or in any editor that speaks [ACP](https://empryo.com/docs/surfaces/acp) with `empryo acp`.
 
-**Building an app? Any free app may detect Empryo, start it and show it in its own interface. You don't have to ask me.** For a paid app, write to me first.
+**Any free app may launch Empryo** and show it in its own interface, no need to ask me. If your product is paid, or has a paid plan, write to me first.
 
 <div align="center">
 <picture>

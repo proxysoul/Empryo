@@ -49,11 +49,10 @@ Commercialization includes:
 (c) embedding, bundling, wrapping, or integrating the Software or substantial
     portions of it into a product or service offered commercially to third
     parties; and
-(d) offering the Software or its functionality to users through a paid app,
-    product, service, API, workflow, or proxy, even when the user installed
-    the Software separately, or selling the Software itself as a service,
-    such as a cloud Empryo, a hosted agent that runs it for your customers,
-    or a renamed Empryo sold as your own product.
+(d) offering third-party access to the Software's functionality through a
+    user interface, API, workflow, proxy, or other product or service as
+    part of a commercial offering, even when the Software is installed
+    separately by the user rather than included in the offering.
 
 These restrictions apply whether payment is direct or indirect, including
 subscriptions, usage fees, advertising revenue, or a paid product or service
@@ -64,15 +63,21 @@ Using the Software internally to produce a deliverable is permitted under
 section 2. Giving customers access to the Software's agent or automation
 functionality as part of your offering is not internal use. For example,
 an employee using Empryo to build a company's paid app is permitted; selling
-Cloud Empryo, a hosted Empryo review bot, or a commercial Empryo wrapper
-requires a separate commercial license. No commercial license is granted
+Cloud Empryo, a hosted agent that runs Empryo for customers, a hosted Empryo
+review bot, a renamed Empryo, or a commercial Empryo wrapper requires a
+separate commercial license. No commercial license is granted
 merely by contacting the Licensor, sponsoring the project, or paying a model
 provider. Permission must be explicitly agreed in writing by the Licensor.
 
-Any free app may detect an installed copy of the Software, start it, and show
-it in its own interface without asking. A free app charges its users nothing.
-A free feature of a paid app does not make that app free. For any use this
-license permits, you may run the Software wherever and however you want.
+Exception for free apps: any free app may detect an installed copy of the
+Software, start it, and show it in its own interface. This needs no
+permission, and nothing in this section restricts it. The exception does not
+cover a paid product, or a free part of a paid offering, that offers the
+Software to its users. That still needs the Licensor's written permission,
+even when the user installed the Software separately.
+
+For any use this license permits, you may run the Software wherever and
+however you want.
 
 4. Your work and independent integrations
 
