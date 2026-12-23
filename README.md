@@ -10,7 +10,9 @@
 
 # Empryo
 
-Knows your code by heart.
+**Knows your projects by heart.**
+
+A coding agent for your desktop, terminal and phone. It maps your code, edits it by name and checks its own work. When one agent is not enough, Mito leads a whole bunch of them.
 
 [Download](https://empryo.com/download) · [Docs](https://empryo.com/docs) · [Benchmarks](https://empryo.com/benchmarks) · [Changelog](https://empryo.com/changelog) · [Discord](https://discord.gg/fX4H7GYSMJ)
 
@@ -25,31 +27,32 @@ Knows your code by heart.
 
 </div>
 
-<details>
-<summary>Watch the demo</summary>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/empryo-demo-still-dark.webp" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/empryo-demo-still-light.webp" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/empryo-demo-dark.webp" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/empryo-demo-light.webp" />
-  <img alt="Empryo maps a repository, follows its connections, edits code and shows the diff in desktop and terminal views" src="assets/empryo-demo-light.webp" width="880" />
-</picture>
-
-[Full video, dark](assets/empryo-demo-dark.mp4) · [Full video, light](assets/empryo-demo-light.mp4)
-
-</details>
-
 ## Install
+
+**Terminal**
 
 ```bash
 curl -fsSL https://empryo.com/install.sh | bash   # macOS, Linux
 irm https://empryo.com/install.ps1 | iex          # Windows
+brew install proxysoul/tap/empryo                 # Homebrew
 ```
 
-Desktop app and installers: [empryo.com/download](https://empryo.com/download) only.
+**Desktop and phone**
 
-Then connect a model and prompt. Code intelligence works out of the box: Empryo maps your code, installs the language servers your project needs and detects your test, lint and typecheck commands in the background, once per project. Nothing to configure, nothing to wait for. [How it works](https://empryo.com/docs/concepts/intelligence)
+| Where | Get it |
+| --- | --- |
+| macOS, Windows, Linux | [empryo.com/download](https://empryo.com/download) |
+| Homebrew, macOS | `brew install --cask proxysoul/tap/empryo-desktop` |
+| Microsoft Store | [Desktop](https://apps.microsoft.com/detail/9p1j4fcrwcdk) · [Terminal](https://apps.microsoft.com/detail/9pg61dcgkw2w) |
+| iPhone, iPad, Apple Watch | [App Store](https://apps.apple.com/us/app/empryo/id6817397907) |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=com.empryo.mobile) |
+| Arch Linux | [pacman repository](https://empryo.com/docs/installation) |
+
+Open a project, connect a model and say what you want. Empryo maps the code and finds your tests on its own.
+
+## Use the plan you already pay for
+
+Run `/login` and sign in with a [subscription you have](https://empryo.com/docs/providers/subscriptions), like ChatGPT, Copilot, Grok or Kimi. An [API key](https://empryo.com/docs/providers/overview) or a local model works too. Some vendors only want their plan in their own app, so read their terms first.
 
 ## What it does
 
@@ -57,6 +60,23 @@ Then connect a model and prompt. Code intelligence works out of the box: Empryo 
 - **It edits by name.** A function or class, replaced exactly.
 - **It checks its own work.** Typecheck, lint and tests, fixed in the same turn.
 - **It remembers.** Decisions and past bugs, per project.
+- **You can change it.** [Morphs](https://empryo.com/docs/tools/morphs) add your own panels and commands to the desktop app.
+
+## Mito leads the others
+
+You tell [Mito](https://empryo.com/docs/agents/mito) what you want. Mito opens lanes across your projects, each one an agent with one job, keeps them moving and only bugs you when something needs you. It won't push or release without your yes. Turn it on with `/bot on`.
+
+<div align="center">
+<a href="https://dl.empryo.com/media/4.0/mito.mp4">
+<img alt="From the Mito film: the computer is busy, so Mito runs the checkout first, pauses the Android build and queues the load test" src="https://dl.empryo.com/media/4.0/mito-poster.webp" width="760" />
+</a>
+
+<sub>Click for the Mito film.</sub>
+</div>
+
+## On your phone
+
+The agent works on your computer and your phone shows every step. Steer it, answer a question or approve a plan from the sofa. Type `/remote` and scan the code. [How it works](https://empryo.com/docs/surfaces/phone)
 
 ## Where Empryo stands
 
@@ -72,9 +92,11 @@ Then connect a model and prompt. Code intelligence works out of the box: Empryo 
 <sub>Every published run, added up. Shorter bars win. Checked against the bill. [All rounds](https://empryo.com/benchmarks)</sub>
 </div>
 
-## Desktop, terminal or headless
+## In your terminal, scripts and other apps
 
-One agent, the same map and memory, wherever you run it.
+Same agent, same map, same memory. Run it in the [terminal](https://empryo.com/docs/surfaces/tui), [without a screen](https://empryo.com/docs/surfaces/headless) in scripts and CI, or in any editor that speaks [ACP](https://empryo.com/docs/surfaces/acp) with `empryo acp`.
+
+**Building an app? Any free app may detect Empryo, start it and show it in its own interface. You don't have to ask me.** For a paid app, write to me first.
 
 <div align="center">
 <picture>
@@ -84,17 +106,17 @@ One agent, the same map and memory, wherever you run it.
 </picture>
 </div>
 
-## Public core and engine
+## License
 
-This repository contains the public SoulForge v2 core and engine code under its [existing SoulForge license](SOULFORGE_LICENSE.md). It is not the full source of Empryo (v3, v4 and later); the current desktop app, new surfaces and newest features are developed privately.
+Empryo is free, also at work, and you can sell what you build with it. It is not open source. Offering Empryo in a paid app, bundling it in a paid product or selling Empryo itself needs my written permission, so ask at **empryo@proxysoul.com**.
 
-## Empryo usage
+The short version is in [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md), and the full text is the [Empryo License 1.0](LICENSE).
 
-Empryo is proprietary. Every release from v3 on, including v4 and later, uses the same Empryo License 1.0 with the same terms. It is free for personal and internal business use, including company development, paid client work and headless CI. You can sell the work you create with it. Selling, hosting, wrapping or bundling Empryo itself as a commercial offering requires the owner's explicit prior written permission in a separate commercial license. Contact **empryo@proxysoul.com**.
+## What is in this repository
 
-The [Empryo license](LICENSE) applies only to distributions supplied under those terms. It does not replace this repository's [SoulForge license](SOULFORGE_LICENSE.md), revoke earlier grants or change their existing conversion rights.
+Issues, [translations](locales) and [morphs](morphs) for Empryo. The source code you see here is SoulForge v2, the version before Empryo, under its [own license](SOULFORGE_LICENSE.md). It stopped at 2.20.25 in July. I develop today's Empryo privately, so don't install from the releases on this page.
 
-Bugs go to [Issues](https://github.com/proxysoul/soulforge/issues), ideas to [Discussions](https://github.com/proxysoul/soulforge/discussions).
+Bugs go to [Issues](https://github.com/proxysoul/Empryo/issues), ideas to [Discussions](https://github.com/proxysoul/Empryo/discussions).
 
 ## Sponsors
 
