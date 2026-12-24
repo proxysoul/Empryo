@@ -108,7 +108,7 @@ Same agent, same map, same memory. Run it in the [terminal](https://empryo.com/d
 
 ## License
 
-Empryo is free, also at work, and you can sell what you build with it. It is not open source. Offering Empryo in a paid app, bundling it in a paid product or selling Empryo itself needs my written permission, so ask at **empryo@proxysoul.com**.
+Empryo is free, also at work, and you can sell what you build with it. Offering Empryo in a paid app, bundling it in a paid product or selling Empryo itself needs my written permission, so ask at **empryo@proxysoul.com**.
 
 The short version is in [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md), and the full text is the [Empryo License 1.0](LICENSE).
 
