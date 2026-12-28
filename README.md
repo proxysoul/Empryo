@@ -42,7 +42,7 @@ brew install proxysoul/tap/empryo                 # Homebrew
 | Where | Get it |
 | --- | --- |
 | macOS, Windows, Linux | [empryo.com/download](https://empryo.com/download) |
-| Homebrew, macOS | `brew install --cask proxysoul/tap/empryo-desktop` |
+| Homebrew, macOS | `brew install --cask empryo` |
 | Microsoft Store | [Desktop](https://apps.microsoft.com/detail/9p1j4fcrwcdk) · [Terminal](https://apps.microsoft.com/detail/9pg61dcgkw2w) |
 | iPhone, iPad, Apple Watch | [App Store](https://apps.apple.com/us/app/empryo/id6817397907) |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.empryo.mobile) |
